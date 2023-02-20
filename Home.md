@@ -1,0 +1,2 @@
+# What is Kelue?
+Kelue is a key-value in-memory data-store written in Rust. It aims to be very simple to use and blazingly fast. Its very "creative" name comes from merging "ke" from key and "lue" from value, see, super creative. 
